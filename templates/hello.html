@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Hello From GeeHaa{% endblock %}</title>
+</head>
+<body>
+    <h1>Hello {{ name }}! Have a Good Day!</h1>
+
+    <script src="{{ url_for('static', filename='js/hello.js') }}"></script>
+</body>
+</html>
